@@ -1,0 +1,1 @@
+An initiative of the [Center for Cooperative Media](https://centerforcooperativemedia.org) at Montclair State University. Code is [Apache-2.0](https://github.com/CenterCoopMedia/run-of-show/blob/main/LICENSE). The Run of Show name is reserved to CCM.
